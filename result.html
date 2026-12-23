@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Данные пользователя</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 40px;
+    }
+    table, th, td {
+      border: 1px solid black;
+      border-collapse: collapse;
+      padding: 10px;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Данные регистрации</h2>
+  <table id="vivod"></table>
+
+  <script>
+    var imya = localStorage.getItem("user_name");
+    var pochta = localStorage.getItem("user_email");
+    var parol = localStorage.getItem("user_pass");
+
+    var tablica = "<tr><th>Поле</th><th>Значение</th></tr>";
+    tablica += "<tr><td>Имя пользователя</td><td>" + imya + "</td></tr>";
+    tablica += "<tr><td>Почта</td><td>" + pochta + "</td></tr>";
+    tablica += "<tr><td>Пароль</td><td>" + parol + "</td></tr>";
+
+    document.getElementById("vivod").innerHTML = tablica;
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Регистрация</title>
+  <link rel="stylesheet" href="https://cloudflare.com" crossorigin="anonymous" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="content">
+    <div class="image">
+      <img src="kartinka.png" alt="Картинка" />
+    </div>
+    <div class="text">
+      С Новым годом!
+    </div>
+  </div>
+
+  <form id="form">
+    <div class="title">Регистрация</div>
+
+    <div>
+      <label for="username">Имя пользователя</label>
+      <i class="fas fa-user"></i>
+      <input type="text" name="username" id="username" placeholder="Иван Иванов" />
+      <i class="fas fa-exclamation-circle failure-icon"></i>
+      <i class="far fa-check-circle success-icon"></i>
+      <div class="error"></div>
+    </div>
+
+    <div>
+      <label for="email">Почта</label>
+      <i class="far fa-envelope"></i>
+      <input type="email" name="email" id="email" placeholder="ivan@gmail.com" />
+      <i class="fas fa-exclamation-circle failure-icon"></i>
+      <i class="far fa-check-circle success-icon"></i>
+      <div class="error"></div>
+    </div>
+
+    <div>
+      <label for="password">Пароль</label>
+      <i class="fas fa-lock"></i>
+      <input type="password" name="password" id="password" placeholder="Введите пароль" />
+      <i class="fas fa-exclamation-circle failure-icon"></i>
+      <i class="far fa-check-circle success-icon"></i>
+      <div class="error"></div>
+    </div>
+
+    <div id="message">
+      <h4>Пароль должен содержать:</h4>
+      <p id="letter" class="invalid"><b>Строчную</b> букву</p>
+      <p id="capital" class="invalid"><b>Заглавную</b> букву</p>
+      <p id="number" class="invalid"><b>Цифру</b></p>
+      <p id="length" class="invalid">Минимум <b>8 символов</b></p>
+    </div>
+
+    <div>
+      <label for="password2">Подтвердите пароль</label>
+      <i class="fas fa-lock"></i>
+      <input type="password" name="password2" id="password2" placeholder="Повторите пароль" />
+      <i class="fas fa-exclamation-circle failure-icon"></i>
+      <i class="far fa-check-circle success-icon"></i>
+      <div class="error"></div>
+    </div>
+
+    <button id="btn" type="submit">Зарегистрироваться</button>
+    <button type="button" id="mail-btn" onclick="sendMail()">Отправить на почту</button>
+  </form>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
